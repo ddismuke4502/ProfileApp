@@ -1,0 +1,59 @@
+{
+  "profile": {
+    "firstName": "Alex",
+    "lastName": "Doe",
+    "title": "iOS Developer",
+    "email": "Alex.doe@icloud.com",
+    "phone": "+1 (555) 123-4567"
+  },
+  "skills": [
+    {
+      "name": "Swift",
+      "category": "Programming",
+      "years": 6,
+      "level": 5
+    },
+    {
+      "name": "SwiftUI",
+      "category": "Framework",
+      "years": 4,
+      "level": 5
+    },
+    {
+      "name": "UIKit",
+      "category": "Framework",
+      "years": 7,
+      "level": 4
+    },
+    {
+      "name": "Core Data",
+      "category": "Database",
+      "years": 5,
+      "level": 4
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior iOS Developer",
+      "company": "TechCorp Inc.",
+      "startDate": "2022-01",
+      "endDate": "Present",
+      "description": "Lead iOS development team in building innovative mobile applications."
+    },
+    {
+      "title": "iOS Developer",
+      "company": "MobileWorks LLC",
+      "startDate": "2020-03",
+      "endDate": "2021-12",
+      "description": "Developed multiple iOS applications for healthcare and finance sectors."
+    },
+    {
+      "title": "iOS Developer",
+      "company": "MobileWorks LLC",
+      "startDate": "2020-03",
+      "endDate": "2021-12",
+      "description": "Developed multiple iOS applications for healthcare and finance sectors."
+    }
+  ]
+}
+

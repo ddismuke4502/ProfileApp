@@ -1,0 +1,95 @@
+{
+    "profile": {
+        "firstName": "Dameion",
+        "lastName": "Dismuke",
+        "title": "Lead iOS / Mobile Developer",
+        "email": "dameionlamar04@gmail.com",
+        "phone": "(434) 285-0437",
+        "summary": "Senior iOS Engineer with 12+ years delivering enterprise-grade apps for Airbnb, Walmart, Toyota, M&T Bank, Lowe’s, Allegiant, Pfizer, and Sony. Expert in Swift, SwiftUI, Combine, MVVM/MVVM-C, and advanced Apple frameworks."
+    },
+    "skills": [
+        {"name": "Swift", "category": "Programming", "years": 12, "level": 5},
+        {"name": "SwiftUI", "category": "Framework", "years": 6, "level": 5},
+        {"name": "UIKit", "category": "Framework", "years": 10, "level": 5},
+        {"name": "Combine", "category": "Framework", "years": 3, "level": 4},
+        {"name": "Core Data", "category": "Database", "years": 7, "level": 4},
+        {"name": "GraphQL", "category": "Networking", "years": 3, "level": 4},
+        {"name": "ARKit", "category": "Framework", "years": 2, "level": 3},
+        {"name": "Core ML", "category": "Framework", "years": 2, "level": 3},
+        {"name": "BLE", "category": "Connectivity", "years": 3, "level": 4}
+    ],
+    "experience": [
+        {
+            "title": "Lead iOS Developer",
+            "company": "Airbnb",
+            "startDate": "2025-01",
+            "endDate": "Present",
+            "location": "McLean, VA (Contract)",
+            "description": "Led SwiftUI prototypes and custom navigation/UITabBar for executive demos; integrated AVKit, MessageUI, CoreData; improved performance with Instruments and mentoring."
+        },
+        {
+            "title": "Lead iOS App Developer",
+            "company": "Walmart (Me@Walmart)",
+            "startDate": "2024-03",
+            "endDate": "2024-12",
+            "location": "Bellevue, WA (Contract)",
+            "description": "Spearheaded features for Schedule, Ask Sam, and My Team; integrated SwiftUI with Tempo/GraphQL; added local notifications; improved stability and testing."
+        },
+        {
+            "title": "Senior iOS App Developer",
+            "company": "Toyota",
+            "startDate": "2023-08",
+            "endDate": "2024-02",
+            "location": "Plano, TX (Contract)",
+            "description": "Contributed to OneApp v3/v2; bridged native modules in React Native; map/navigation work; CI with Jenkins; security fixes and migration planning."
+        },
+        {
+            "title": "Senior iOS App Developer",
+            "company": "M&T Bank",
+            "startDate": "2020-08",
+            "endDate": "2023-07",
+            "location": "Buffalo, NY (Contract)",
+            "description": "SwiftUI + Combine MVVM features, BLE location, OKTA SSO, unit/UI tests with Jenkins; SDKs with CocoaPods."
+        },
+        {
+            "title": "Senior iOS Mobile App Developer",
+            "company": "Lowe’s",
+            "startDate": "2018-12",
+            "endDate": "2020-08",
+            "location": "Mooresville, NC (Contract)",
+            "description": "UIKit MVVM-C features: Rewards List, Track Your Order, Apple Watch; RxSwift; Firebase Crashlytics; REST/URLSession."
+        },
+        {
+            "title": "Senior iOS Engineer",
+            "company": "Allegiant Air",
+            "startDate": "2018-01",
+            "endDate": "2018-11",
+            "location": "Las Vegas, NV (Contract)",
+            "description": "UIKit/Objective-C, UIWebView content, HIPAA compliance via Keychain encryption, debugging with GDB."
+        },
+        {
+            "title": "Senior iOS Developer",
+            "company": "Pfizer",
+            "startDate": "2015-09",
+            "endDate": "2017-12",
+            "location": "New York, NY (Contract)",
+            "description": "Custom UI with XIBs/Storyboards; POP; MVC; Obj-C → Swift migrations; Auto Layout/Size Classes."
+        },
+        {
+            "title": "iOS Developer",
+            "company": "Magzter Inc.",
+            "startDate": "2014-04",
+            "endDate": "2015-08",
+            "location": "New York, NY (Contract)",
+            "description": "REST with AFNetworking; Core Data; JSON parsing; PDF rendering; Agile/SCRUM."
+        },
+        {
+            "title": "iOS Developer",
+            "company": "Sony",
+            "startDate": "2013-01",
+            "endDate": "2014-03",
+            "location": "New York, NY (Contract)",
+            "description": "Hearing Control app; BLE connectivity; UI for self-fitting tests; accessibility and audio streaming."
+        }
+    ]
+}
